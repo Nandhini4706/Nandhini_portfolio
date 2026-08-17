@@ -1,0 +1,10 @@
+Place your resume PDF here with this exact filename:
+
+Nandhini-M-Resume.pdf
+
+Full path: public/resume/Nandhini-M-Resume.pdf
+
+The "Download Resume" buttons in the Navbar and Hero already link to this path,
+so once the file is added, both buttons will work immediately — no code changes needed.
+
+Delete this text file after adding the real PDF.
