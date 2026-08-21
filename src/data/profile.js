@@ -3,16 +3,16 @@
 
 export const profile = {
   name: 'Nandhini M',
-  role: 'Software Developer',
-  subRole: 'Java Full Stack Developer · AI Integration',
+  role: 'Java Full Stack Developer',
+  subRole: 'Java · Spring Boot · ReactJS',
   headline: 'Building scalable applications with Java, Spring Boot, React & AI',
   description:
-    'Building full-stack applications using Java, Spring Boot, ReactJS, REST APIs, MySQL and AI-powered technologies.',
+    'Java Full Stack Developer building end-to-end applications with Java, Spring Boot, REST APIs, MySQL, ReactJS and AI-powered technologies.',
   email: 'nandhinimm4706@gmail.com',
   linkedin: 'https://www.linkedin.com/in/nandhini-m-833b25294/',
   github: 'https://github.com/Nandhini4706/',
   leetcode: 'https://leetcode.com/u/shine_07/',
-  resumePath: '/resume/Nandhini-M-Resume.pdf',
+  resumePath: '/resume/Nandhini-M-Resume.html',
   photo: '/images/nandhini-profile.jpg',
 }
 

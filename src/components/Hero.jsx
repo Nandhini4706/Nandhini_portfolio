@@ -114,7 +114,7 @@ export default function Hero() {
           transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
           className="order-1 lg:order-2 flex justify-center lg:justify-end"
         >
-          <div className="relative">
+          <div className="relative flex flex-col items-center">
             <div
               aria-hidden="true"
               className="absolute -inset-4 rounded-[2rem] bg-gradient-to-br from-accent-400/20 to-navy-300/10 dark:from-accent-500/15 dark:to-navy-700/20 -z-10"
@@ -127,7 +127,7 @@ export default function Hero() {
               />
             </div>
 
-            <div className="absolute -bottom-4 -left-6 sm:-left-10 flex flex-wrap gap-2 max-w-[220px]">
+            <div className="mt-5 flex w-full max-w-[320px] flex-wrap justify-center gap-2">
               {techLabels.map((label) => (
                 <span
                   key={label}

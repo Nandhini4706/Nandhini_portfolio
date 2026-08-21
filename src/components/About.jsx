@@ -9,7 +9,7 @@ export default function About() {
         <Reveal>
           <p className="eyebrow mb-3">About</p>
           <h2 className="text-3xl sm:text-4xl font-bold text-navy-900 dark:text-white max-w-2xl">
-           Final-year Biomedical Engineering student focused on building practical software solutions with Java, Spring Boot, React, and AI integration.
+           Biomedical Engineering student focused on building practical full-stack solutions with Java, Spring Boot, React, and AI integration.
           </h2>
         </Reveal>
 
